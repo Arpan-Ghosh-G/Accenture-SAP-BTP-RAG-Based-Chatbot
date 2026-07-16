@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.virtualenvs/
+*.log
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+dist/
+
+# Environment
+.env
+.env.local
+.env.production
+.env.development
+
+# ChromaDB
+chroma_db/
+
+# Uploads
+backend/uploads/
+!backend/uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python files
+backend/embedding_model.py
