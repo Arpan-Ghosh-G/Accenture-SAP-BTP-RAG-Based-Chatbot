@@ -210,6 +210,9 @@ All configuration is in `backend/.env`:
 | `CHUNK_OVERLAP` | PDF chunk overlap (characters) | `50` |
 | `TOP_K` | Number of chunks to retrieve | `5` |
 
+<img width="1600" height="810" alt="image" src="https://github.com/user-attachments/assets/7f72e227-8f76-4648-a56b-3f9fefec3646" />
+
+
 ---
 
 ## Security
